@@ -1,0 +1,125 @@
+/* Собрано tools/build-icons.js: 91 значков. Не править вручную. */
+@font-face {
+  font-family: "Phosphor-Fill";
+  src: url("./Phosphor-Fill.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+.ph-fill {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "Phosphor-Fill" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Enable Ligatures ================ */
+  letter-spacing: 0;
+  -webkit-font-feature-settings: "liga";
+  -moz-font-feature-settings: "liga=1";
+  -moz-font-feature-settings: "liga";
+  -ms-font-feature-settings: "liga" 1;
+  font-feature-settings: "liga";
+  -webkit-font-variant-ligatures: discretionary-ligatures;
+  font-variant-ligatures: discretionary-ligatures;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ph-fill.ph-arrow-down:before { content: "\e03e"; }
+.ph-fill.ph-arrow-left:before { content: "\e058"; }
+.ph-fill.ph-arrow-right:before { content: "\e06c"; }
+.ph-fill.ph-arrow-up:before { content: "\e08e"; }
+.ph-fill.ph-arrow-up-right:before { content: "\e092"; }
+.ph-fill.ph-arrows-clockwise:before { content: "\e094"; }
+.ph-fill.ph-book-open-text:before { content: "\e8f2"; }
+.ph-fill.ph-brain:before { content: "\e74e"; }
+.ph-fill.ph-briefcase:before { content: "\e0ee"; }
+.ph-fill.ph-buildings:before { content: "\e102"; }
+.ph-fill.ph-calendar-check:before { content: "\e712"; }
+.ph-fill.ph-calendar-x:before { content: "\e10c"; }
+.ph-fill.ph-cards:before { content: "\e0f8"; }
+.ph-fill.ph-caret-right:before { content: "\e13a"; }
+.ph-fill.ph-certificate:before { content: "\e766"; }
+.ph-fill.ph-chalkboard-teacher:before { content: "\e600"; }
+.ph-fill.ph-chart-line-up:before { content: "\e156"; }
+.ph-fill.ph-chart-polar:before { content: "\eaa8"; }
+.ph-fill.ph-chat-circle-text:before { content: "\e16e"; }
+.ph-fill.ph-chats-circle:before { content: "\e17e"; }
+.ph-fill.ph-check:before { content: "\e182"; }
+.ph-fill.ph-check-circle:before { content: "\e184"; }
+.ph-fill.ph-check-square-offset:before { content: "\e188"; }
+.ph-fill.ph-clock:before { content: "\e19a"; }
+.ph-fill.ph-cloud-slash:before { content: "\e1b6"; }
+.ph-fill.ph-coffee:before { content: "\e1c2"; }
+.ph-fill.ph-compass:before { content: "\e1c8"; }
+.ph-fill.ph-corners-out:before { content: "\e1d0"; }
+.ph-fill.ph-credit-card:before { content: "\e1d2"; }
+.ph-fill.ph-device-mobile:before { content: "\e1e0"; }
+.ph-fill.ph-dots-six-vertical:before { content: "\eae2"; }
+.ph-fill.ph-download-simple:before { content: "\e20c"; }
+.ph-fill.ph-facebook-logo:before { content: "\e226"; }
+.ph-fill.ph-file-text:before { content: "\e23a"; }
+.ph-fill.ph-film-strip:before { content: "\e792"; }
+.ph-fill.ph-fingerprint:before { content: "\e23e"; }
+.ph-fill.ph-flag-banner:before { content: "\e622"; }
+.ph-fill.ph-game-controller:before { content: "\e26e"; }
+.ph-fill.ph-gift:before { content: "\e276"; }
+.ph-fill.ph-graduation-cap:before { content: "\e62c"; }
+.ph-fill.ph-grid-nine:before { content: "\ec8c"; }
+.ph-fill.ph-hand-heart:before { content: "\e810"; }
+.ph-fill.ph-handbag:before { content: "\e29c"; }
+.ph-fill.ph-handshake:before { content: "\e582"; }
+.ph-fill.ph-heart:before { content: "\e2a8"; }
+.ph-fill.ph-image:before { content: "\e2ca"; }
+.ph-fill.ph-instagram-logo:before { content: "\e2d0"; }
+.ph-fill.ph-key:before { content: "\e2d6"; }
+.ph-fill.ph-laptop:before { content: "\e586"; }
+.ph-fill.ph-leaf:before { content: "\e2da"; }
+.ph-fill.ph-lightning:before { content: "\e2de"; }
+.ph-fill.ph-list-checks:before { content: "\eadc"; }
+.ph-fill.ph-lock-key:before { content: "\e2fe"; }
+.ph-fill.ph-lock-simple:before { content: "\e308"; }
+.ph-fill.ph-magnifying-glass:before { content: "\e30c"; }
+.ph-fill.ph-map-pin:before { content: "\e316"; }
+.ph-fill.ph-medal:before { content: "\e320"; }
+.ph-fill.ph-minus:before { content: "\e32a"; }
+.ph-fill.ph-moon:before { content: "\e330"; }
+.ph-fill.ph-notebook:before { content: "\e34e"; }
+.ph-fill.ph-paper-plane-tilt:before { content: "\e398"; }
+.ph-fill.ph-path:before { content: "\e39c"; }
+.ph-fill.ph-pause:before { content: "\e39e"; }
+.ph-fill.ph-pen-nib:before { content: "\e3ac"; }
+.ph-fill.ph-phone:before { content: "\e3b8"; }
+.ph-fill.ph-play:before { content: "\e3d0"; }
+.ph-fill.ph-play-circle:before { content: "\e3d2"; }
+.ph-fill.ph-plus:before { content: "\e3d4"; }
+.ph-fill.ph-presentation-chart:before { content: "\e656"; }
+.ph-fill.ph-puzzle-piece:before { content: "\e596"; }
+.ph-fill.ph-seal-check:before { content: "\e606"; }
+.ph-fill.ph-shield-check:before { content: "\e40c"; }
+.ph-fill.ph-sign-in:before { content: "\e428"; }
+.ph-fill.ph-sign-out:before { content: "\e42a"; }
+.ph-fill.ph-sliders-horizontal:before { content: "\e434"; }
+.ph-fill.ph-sparkle:before { content: "\e6a2"; }
+.ph-fill.ph-speaker-high:before { content: "\e44a"; }
+.ph-fill.ph-speaker-slash:before { content: "\e45a"; }
+.ph-fill.ph-squares-four:before { content: "\e464"; }
+.ph-fill.ph-sun:before { content: "\e472"; }
+.ph-fill.ph-tag:before { content: "\e478"; }
+.ph-fill.ph-target:before { content: "\e47c"; }
+.ph-fill.ph-telegram-logo:before { content: "\e5bc"; }
+.ph-fill.ph-trophy:before { content: "\e67e"; }
+.ph-fill.ph-truck:before { content: "\e4b4"; }
+.ph-fill.ph-users-four:before { content: "\e68c"; }
+.ph-fill.ph-users-three:before { content: "\e68e"; }
+.ph-fill.ph-video-camera:before { content: "\e4da"; }
+.ph-fill.ph-warning-circle:before { content: "\e4e2"; }
+.ph-fill.ph-x:before { content: "\e4f6"; }
+.ph-fill.ph-youtube-logo:before { content: "\e4fc"; }

@@ -1,0 +1,13 @@
+{
+  "name": "Центр развития бизнеса и личности «Приоритет»",
+  "short_name": "Приоритет",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#d7141a",
+  "icons": [
+    { "src": "/img/brand/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/img/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
